@@ -19,4 +19,4 @@ SIL Open Font License 1.1 (전문은 `licenses/`): Black Han Sans, IBM Plex Sans
 
 ## 직접 만든 것
 
-차, 통나무집, 출발 게이트, 가로등, 표지판, 울타리 모델은 Blender 로 만들었다.
+차, 통나무집, 출발 게이트, 가로등, 표지판, 울타리 모델은 `tools/` 의 Blender 스크립트로 만들었다. "바람"과 "설표"는 그 차 모델을 `tools/make_variants.gd` 로 고쳐 만들었다.
